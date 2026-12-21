@@ -2,6 +2,7 @@
 layout: post
 title:  "Cleaner CDK Code #10: clean patches"
 date:   2011-08-20 00:10
+modified_date: 2011-08-22
 blogger-link: https://chem-bla-ics.blogspot.com/2011/08/cleaner-cdk-code-10-clean-patches.html
 doi: 10.59350/xav63-91667
 tags: cdk git
@@ -47,3 +48,7 @@ patch):
 +        mol.addBond(3, 4, CDKConstants.BONDORDER_DOUBLE);
 +        mol.addBond(4, 0, CDKConstants.BONDORDER_SINGLE);
 ```
+
+**Update:** It's fine to have whitespace changes as *separate* patches; if one
+knows only whitespace changes, that requires a different kind of reviewing.
+Just don't mix it with functional changes that require more in-depth reviewing.
